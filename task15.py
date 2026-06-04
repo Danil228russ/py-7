@@ -2,7 +2,7 @@ def process_numbers():
     with open('input.txt', 'r', encoding='utf-8') as f:
         text = f.read()
     
-    # Разбиваем по пробельным символам и преобразуем в int
+   
     nums = list(map(int, text.split()))
     
     total = len(nums)

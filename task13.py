@@ -7,6 +7,6 @@ def random_line():
         if lines:
             print(random.choice(lines).strip())
     except FileNotFoundError:
-        pass  # файл пуст или не существует — ничего не выводим
+        pass  
 
 random_line()
